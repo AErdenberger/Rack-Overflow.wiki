@@ -16,9 +16,9 @@
 * Rating is displayed for each post
 
 ## Answers
-* Logged in users can answer posts
+* Logged in users can answer posts, these act as replies to the original post
 * AI answer for each original
-* answers for each post will be displayed below the post
+* Answers for each post will be displayed below the post
 
 ## Search
 * Logged in users will be able to search for posts related to their questions
