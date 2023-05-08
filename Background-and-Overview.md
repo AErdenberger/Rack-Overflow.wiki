@@ -10,14 +10,18 @@ Are you training for an Iron Man? Simply start a conversation and have other
 folks who are also training for that even reply to what their training regimens 
 look like.
 
-Added to the Stack Over Flow model of social media
+
+***
+
+
+Added to the Stack Overflow model of social media
 we will use Open AI service as part of that crowd sourcing feedback. 
 
-As part of the process, people will be invited to describe their specifice workouts
-as part of their profile.  
+As part of the process, people will be invited to describe their specific workouts
+as part of their posts
 
 First scenario:
-I am 32 and I have a goal of losing thirty-five pounds.  I have lupus and joint probleams
+I am 32 and I have a goal of losing thirty-five pounds.  I have lupus and joint problems
 due to that so I cannot do heavy impact. 
 
 Her workout would pop up on:
@@ -26,7 +30,7 @@ Her workout would pop up on:
                       
 How can I improve my workout to lose weight faster?
           
-An AI suggestion is written. This occur first as it is immediate. Then people can
+An AI suggestion is written. This occurs first as it is immediate. Then people can
 see the original question posed and the AI response.  The crowd will comment on both
 the workout as well as the AI response.
 
@@ -34,11 +38,8 @@ The original questioner as we as commenters will have tags such as Lupus, over-w
 This will allow querying this information to make it available to curious users and search engines.
 
 Second scenario:
-I am 45 year old male, training for a marathon, I have 10 hrs a week to devote
-to this.  I have had moderate benefit from my current workout on my stamina,
 
-                      modal describing workout
+![image](https://user-images.githubusercontent.com/123604279/236945769-0bb864f3-0a1b-4454-84be-f1efaaf43445.png)
 
-How can I improve my stamina?
 
 Crowd sourced comments including Open AI.
