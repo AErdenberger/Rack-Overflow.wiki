@@ -1,3 +1,3 @@
-WE got some stuff, they do things:
-
-And here's how minimally it can function:
+- Users can create a profile and provide information about their workouts
+- Questions and answers are tagged with relevant keywords (e.g. Lupus, marathon training, etc.) for easy searching and browsing
+- Basic website functionality for asking and answering questions, creating profiles, and searching/tagging questions
