@@ -3,4 +3,4 @@ Rack Overflow will be built with the MERN Stack
 * Express
 * React
 * NodeJS
-* ChatGPT(?)
+* OpenAI
