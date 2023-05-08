@@ -17,6 +17,7 @@
 
 ## Answers
 * Logged in users can answer posts
+* AI answer for each original
 * answers for each post will be displayed below the post
 
 ## Search
