@@ -26,14 +26,12 @@ Her workout would pop up on:
                       
 How can I improve my workout to lose weight faster?
           
-An AI suggestion is written. This would be first as it is immediate. Then people can
-see this output and leave comments, recommenations and concerns;
+An AI suggestion is written. This occur first as it is immediate. Then people can
+see the original question posed and the AI response.  The crowd will comment on both
+the workout as well as the AI response.
 
-As part of this process the person leaving the original question as we as the 
-commenters can have tags such as Lupus, over-weight etc, stored as custom tags 
-associated with the comments, question and over-all discussion that will make
-querying this information available to make discussions accessible to people who
-read about the workouts without leaving a question or a comment.
+The original questioner as we as commenters will have tags such as Lupus, over-weight etc, stored as custom tags 
+This will allow querying this information to make it available to curious users and search engines.
 
 Second scenario:
 I am 45 year old male, training for a marathon, I have 10 hrs a week to devote
@@ -43,4 +41,4 @@ to this.  I have had moderate benefit from my current workout on my stamina,
 
 How can I improve my stamina?
 
-Same flow of an AI response an peoples comments.
+Crowd sourced comments including Open AI.
