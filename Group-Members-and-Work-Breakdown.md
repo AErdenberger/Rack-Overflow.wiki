@@ -28,8 +28,8 @@
 * David L: Help with Backend Ratings/Answers
 
 ## Thursday
-# Implement Search
-# Final styling
+* Implement Search
+* Final styling
 
 ## Friday
 * Whole Team:Presentation
