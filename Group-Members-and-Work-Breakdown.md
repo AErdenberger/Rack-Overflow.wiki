@@ -14,7 +14,7 @@
 
 ## Monday
 * Alex: Team Lead and floater
-* David G: Frontend User Auth, MongoDB set up, Schema design, OpenAI research
+* David G: MongoDB set up, Schema design, complete OpenAI Quickstart 
 * Steven and Josh: Frontend User Auth
 * David L: Help with Backend User Auth
 
