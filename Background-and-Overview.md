@@ -21,18 +21,8 @@ As part of the process, people will be invited to describe their specific workou
 as part of their posts
 
 First scenario:
-I am 32 and I have a goal of losing thirty-five pounds.  I have lupus and joint problems
-due to that so I cannot do heavy impact. 
 
-Her workout would pop up on:
-                      
-                      modal describing workout
-                      
-How can I improve my workout to lose weight faster?
-          
-An AI suggestion is written. This occurs first as it is immediate. Then people can
-see the original question posed and the AI response.  The crowd will comment on both
-the workout as well as the AI response.
+![image](https://user-images.githubusercontent.com/123604279/236948786-a6ee926e-c9df-4a9f-965d-cd72a0d8c3ba.png)
 
 The original questioner as we as commenters will have tags such as Lupus, over-weight etc, stored as custom tags 
 This will allow querying this information to make it available to curious users and search engines.
