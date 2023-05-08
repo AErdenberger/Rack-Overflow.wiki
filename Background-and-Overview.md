@@ -24,7 +24,7 @@ First scenario:
 
 ![image](https://user-images.githubusercontent.com/123604279/236948786-a6ee926e-c9df-4a9f-965d-cd72a0d8c3ba.png)
 
-The original questioner as we as commenters will have tags such as Lupus, over-weight etc, stored as custom tags 
+The original questioner as well as commenters will have tags such as Lupus, over-weight etc, stored as custom tags on the post 
 This will allow querying this information to make it available to curious users and search engines.
 
 Second scenario:
@@ -32,4 +32,4 @@ Second scenario:
 ![image](https://user-images.githubusercontent.com/123604279/236945769-0bb864f3-0a1b-4454-84be-f1efaaf43445.png)
 
 
-Crowd sourced comments including Open AI.
+Crowd sourced comments including Open AI will display on the post's page itself.
