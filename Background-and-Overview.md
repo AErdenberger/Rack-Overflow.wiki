@@ -37,7 +37,7 @@ Second scenario:
 I am 45 year old male, training for a marathon, I have 10 hrs a week to devote
 to this.  I have had moderate benefit from my current workout on my stamina,
 
-                 modal describing workout
+                      modal describing workout
 
 How can I improve my stamina?
 
